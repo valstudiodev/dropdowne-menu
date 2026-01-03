@@ -159,7 +159,7 @@ address {
           flex-grow: 1;
 }
 
-@media (max-width: 50.9375em) {
+@media (max-width: 51.875em) {
   .menu-header {
     display: block;
     position: fixed;
@@ -233,7 +233,7 @@ address {
             align-items: flex-end;
   }
 }
-@media (max-width: 50.9375em) {
+@media (max-width: 51.875em) {
   .menu-header__item {
     color: #000;
   }
@@ -548,7 +548,7 @@ html[data-input=mouse] .button:hover {
   -webkit-transition: all 0.3s;
   transition: all 0.3s;
 }
-@media (min-width: 50.99875em) {
+@media (min-width: 51.93625em) {
   .icon-menu {
     display: none;
   }
@@ -652,5 +652,9 @@ html[data-input=keyboard] .is-active .submenu-dropdowne {
   display: block;
 }
 html[data-input=keyboard] .is-active .menu-dropdown__link::before {
+  rotate: 90deg;
+}
+
+html[data-input=touch] .menu-dropdown__item--submenu.is-active .menu-dropdown__link::before {
   rotate: 90deg;
 }

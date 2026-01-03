@@ -85,3 +85,15 @@ html[data-input="keyboard"] {
    }
 
 }
+
+html[data-input="touch"] {
+   .menu-dropdown__item--submenu {
+      &.is-active {
+         .menu-dropdown__link {
+            &::before {
+               rotate: 90deg;
+            }
+         }
+      }
+   }
+}

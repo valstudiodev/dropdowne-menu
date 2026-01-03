@@ -49,7 +49,7 @@
 
 .menu-header {
 
-   @media (max-width: toEm(815)) {
+   @media (max-width: toEm(830)) {
       display: block;
       position: fixed;
       top: 0;
@@ -100,7 +100,7 @@
    // .menu-header__item
    &__item {
 
-      @media (max-width: toEm(815)) {
+      @media (max-width: toEm(830)) {
         color: $black;
       }
    }
